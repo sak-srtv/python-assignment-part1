@@ -8,7 +8,9 @@ This assignment contains four Python tasks that cover essential Python concepts 
 
 ## 📁 Files
 
-### 1. **part1_grade_tracker.py**
+###  **part1_grade_tracker.py**
+
+### 1. **TASK 1**
 **Data Parsing and Profile Cleaning**
 
 Processes raw student data with inconsistent formatting and cleans it into a structured format.
@@ -34,7 +36,7 @@ Marks : [88, 72, 95, 60, 78]
 
 ---
 
-### 2. **task2.py**
+### 2. **TASK 2**
 **Student Grade Analysis and Mark Entry System**
 
 Analyzes a student's performance across multiple subjects and provides an interactive mark entry system.
@@ -57,7 +59,7 @@ Analyzes a student's performance across multiple subjects and provides an intera
 
 ---
 
-### 3. **task3.py**
+### 3. **TASK 3**
 **Class Report Generation**
 
 Generates a comprehensive report for an entire class showing average performance and pass/fail status.
@@ -84,7 +86,7 @@ Sneha Pillai       |   75.60 | Pass
 
 ---
 
-### 4. **task4.py**
+### 4. **TASK 4**
 **Text Processing and String Manipulation**
 
 Performs various string operations on an essay about Python programming.
@@ -111,17 +113,13 @@ Performs various string operations on an essay about Python programming.
 
 ## 🚀 How to Run
 
-### Run individual scripts:
+### Run scripts:
 ```bash
 python part1_grade_tracker.py
-python task2.py
-python task3.py
-python task4.py
 ```
 
-### For task2.py (Interactive Mode):
+### For TASK 2:
 ```bash
-python task2.py
 # Follow prompts to enter subject names and marks
 # Type "done" when finished entering new subjects
 ```
